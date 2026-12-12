@@ -4,7 +4,7 @@ import { ArrowUpRight, GraduationCap } from 'lucide-react';
 export function DipaLogoMark({ className = 'h-12 w-auto' }: { className?: string }) {
   return (
     <img
-      src="/assets/aistudio/logo_d98e4740.png"
+      src={`${import.meta.env.BASE_URL}assets/aistudio/logo_d98e4740.png`}
       alt="Dipa Learning Center — One Stop Learning Course For Kids"
       className={`object-contain shrink-0 ${className}`}
     />

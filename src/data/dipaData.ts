@@ -1,3 +1,10 @@
+import sempoaImg from '../assets/images/dipa_sempoa_kids_1796884706478.jpg';
+import englishImg from '../assets/images/dipa_english_reading_1796884705759.jpg';
+import rainbowArtImg from '../assets/images/dipa_rainbow_art_1796884706071.jpg';
+import mentorImg from '../assets/images/dipa_mentor_portrait_1796884706933.jpg';
+import classroomImg from '../assets/images/dipa_classroom_interactive_1796884708321.jpg';
+import splashImg from '../assets/images/dipa_splash_swimming_1796884708294.jpg';
+
 export interface DipaProgram {
   id: string;
   name: string;
@@ -58,12 +65,12 @@ export interface DipaArticle {
 }
 
 export const DIPA_IMAGES = {
-  sempoa: '/src/assets/images/dipa_sempoa_kids_1796884706478.jpg',
-  english: '/src/assets/images/dipa_english_reading_1796884705759.jpg',
-  rainbowArt: '/src/assets/images/dipa_rainbow_art_1796884706071.jpg',
-  mentor: '/src/assets/images/dipa_mentor_portrait_1796884706933.jpg',
-  classroom: '/src/assets/images/dipa_classroom_interactive_1796884708321.jpg',
-  splash: '/src/assets/images/dipa_splash_swimming_1796884708294.jpg',
+  sempoa: sempoaImg,
+  english: englishImg,
+  rainbowArt: rainbowArtImg,
+  mentor: mentorImg,
+  classroom: classroomImg,
+  splash: splashImg,
 } as const;
 
 export const DIPA_ADVANTAGES: DipaAdvantageDetail[] = [

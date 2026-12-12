@@ -1,0 +1,6 @@
+{
+  "name": "Dipa Learning Center",
+  "description": "One Stop Learning Course untuk anak usia 3–15 tahun di Kota Malang. Program Sempoa SIP, Bahasa Inggris, Baca Tulis, Matematika, Rainbow Art, dan Splash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
